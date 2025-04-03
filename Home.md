@@ -14,7 +14,21 @@ Nhận diện khuôn mặt:
 + Python api() đẩy data của sinh viên nhận diện được theo thời gian thực firebase, aws
 
 Flow of Work:
-+ xử lý ảnh bằng Python 
-+ Từ raspberry pi 4 trả output restful api thời gian thực không xử lý dữ liệu, 
++ xử lý ảnh bằng Python (Output: confidence level ảnh)
++ Add thông tin Student ID bằng voice Recogintion, hoặc text input
++ Chương trình được chạy trên Ras Pi 4.
++ [Backup] chương trình chạy trên EC2
++ Từ raspberry pi 4 trả output (studentID, image confidence Level) tới restful api thời gian thực không xử lý dữ liệu, 
+
+Python Restful API:
++ input ( studentID, image Confidence Level)
++ Action: Save data (CSDL)
++ output: sucess or fail.
+
+Python Restful API = web application.
+
 + Python Restful Api thực hiện lưu, xử lý.. at backend (api)
+
+Cổng web:
+
 + web protal thực hiện tương tác dữ liệu (& Database).
