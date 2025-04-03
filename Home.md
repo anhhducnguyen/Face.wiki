@@ -35,3 +35,11 @@ Cổng web:
 
 
 Sơ đồ cấu trúc (structural Diagram)
+
+ 4. Chạy mô hình nhận diện trên server và gửi dữ liệu từ Raspberry Pi
+Nếu Raspberry Pi 4 vẫn không đủ mạnh, bạn có thể:
+✅ Dùng Raspberry Pi chỉ để thu hình ảnh, sau đó gửi ảnh lên server mạnh hơn để xử lý.
+✅ Server chạy mô hình deep learning (FaceNet, ArcFace) để nhận diện rồi trả kết quả về Raspberry Pi.
+✅ Cách này giúp hệ thống chạy nhanh hơn, nhưng cần có mạng LAN hoặc Internet.
+
+
