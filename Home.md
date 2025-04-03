@@ -12,4 +12,9 @@ Nhận diện khuôn mặt:
 + Nhập vào ảnh sinh viên so sánh 
 + Output: Mã sinh viên, ảnh giống nhau
 + Python api() đẩy data của sinh viên nhận diện được theo thời gian thực firebase, aws
-+ 
+
+Flow of Work:
++ xử lý ảnh bằng Python 
++ Từ raspberry pi 4 trả output restful api thời gian thực không xử lý dữ liệu, 
++ Python Restful Api thực hiện lưu, xử lý.. at backend (api)
++ web protal thực hiện tương tác dữ liệu (& Database).
