@@ -32,3 +32,6 @@ Python Restful API = web application.
 Cổng web:
 
 + web protal thực hiện tương tác dữ liệu (& Database).
+
+
+Sơ đồ cấu trúc (structural Diagram)
